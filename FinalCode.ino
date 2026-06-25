@@ -50,7 +50,7 @@ void setup() {
   lcd.print("QUALITY MONITOR");
   lcd.setCursor(-4, 2);
   lcd.print("By Adithya");
-   lcd.setCursor(-4, 3);
+  lcd.setCursor(-4, 3);
   lcd.print("Pilapitiya");
   delay(8000);
 
